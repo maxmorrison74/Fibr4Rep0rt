@@ -1,0 +1,10 @@
+Aggiungi in Info.plist:
+
+Privacy - Location When In Use Usage Description
+Serve per proporre automaticamente l'indirizzo del cantiere tramite GPS.
+
+Privacy - Camera Usage Description
+Serve per scattare foto del lavoro direttamente dall'app.
+
+Privacy - Photo Library Usage Description
+Serve per scegliere foto dalla libreria.

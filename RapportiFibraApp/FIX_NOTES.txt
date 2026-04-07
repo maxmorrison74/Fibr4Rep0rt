@@ -1,0 +1,16 @@
+FIX APPLICATI:
+
+1) PDF export:
+- ora salva sempre file valido
+- apre automaticamente share sheet
+
+2) Squadra default:
+- impostata a: CableTO17
+- membri: Hammouch, Morittu, Moumen, Salomone
+
+3) Indirizzo cantiere:
+- NON geotag
+- usa GPS per proporre indirizzo automatico (reverse geocoding)
+
+IMPORTANTE:
+Sostituisci completamente questi file nel progetto.
